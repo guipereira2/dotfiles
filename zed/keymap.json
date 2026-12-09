@@ -112,6 +112,12 @@
         },
     },
     {
+        "context": "MarkdownPreview",
+        "bindings": {
+            "ctrl-a f": "buffer_search::Deploy",
+        },
+    },
+    {
         "context": "TabSwitcher",
         "bindings": {
             "ctrl-backspace": null,
