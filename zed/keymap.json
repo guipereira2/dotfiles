@@ -107,7 +107,7 @@
         "context": "GitPanel",
         "bindings": {
             "ctrl-a shift-a": "git::StageAll",
-            "ctrl-a shift-g": "git::Push",
+            "ctrl-a shift-p": "git::Push",
             "ctrl-a shift-f": "git::Pull",
         },
     },
@@ -296,6 +296,12 @@
         "bindings": {
             "ctrl-a shift-y": "agent::Keep",
             "ctrl-a shift-r": "agent::Reject",
+        },
+    },
+    {
+        "context": "GitPanel > Editor",
+        "bindings": {
+            "ctrl-a shift-p": "git::Push",
         },
     },
 ]
