@@ -108,7 +108,6 @@
         "bindings": {
             "ctrl-a shift-a": "git::StageAll",
             "ctrl-a shift-p": "git::Push",
-            "ctrl-a shift-f": "git::Pull",
         },
     },
     {
