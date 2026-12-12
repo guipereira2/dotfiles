@@ -10,6 +10,7 @@
         "context": "Workspace",
         "bindings": {
             "ctrl-b": "workspace::ToggleRightDock",
+            "ctrl-shift-d": ["task::Spawn", { "task_name": "docs: buscar" }],
             "ctrl-a b": "project_panel::ToggleFocus",
             "ctrl-a a": "agent::Toggle",
             "ctrl-a o": "outline_panel::ToggleFocus",
@@ -148,6 +149,7 @@
             "ctrl-a shift-p": "editor::ToggleDiagnostics",
             "ctrl-s": "workspace::Save",
             "ctrl-d": "editor::ShowCompletions",
+            "ctrl-shift-d": ["task::Spawn", { "task_name": "docs: buscar" }],
             "ctrl-;": null,
             "ctrl-\\": null,
         },

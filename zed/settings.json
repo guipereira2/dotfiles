@@ -26,6 +26,7 @@
         "provider": "zed",
         "mode": "eager",
     },
+    "read_only_files": ["**/zed-docs/**", "..."],
     "project_panel": {},
     "outline_panel": {},
     "git_panel": {},

@@ -1,0 +1,10 @@
+[
+    {
+        "label": "docs: buscar",
+        "command": "$HOME/.config/zed/docs.sh",
+        "use_new_terminal": false,
+        "allow_concurrent_runs": true,
+        "reveal_target": "center",
+        "hide": "on_success",
+    },
+]
