@@ -60,6 +60,8 @@
     {
         "context": "ProjectSearchBar",
         "bindings": {
+            "ctrl-n": "search::SelectNextMatch",
+            "ctrl-p": "search::SelectPreviousMatch",
             "ctrl-a r": "search::ToggleReplace",
         },
     },
@@ -72,6 +74,8 @@
     {
         "context": "ProjectSearchView > Editor && VimControl",
         "bindings": {
+            "ctrl-n": "search::SelectNextMatch",
+            "ctrl-p": "search::SelectPreviousMatch",
             "enter": "editor::OpenExcerpts",
         },
     },
