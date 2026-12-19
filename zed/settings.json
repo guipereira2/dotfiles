@@ -34,9 +34,27 @@
     "icon_theme": "JetBrains New UI Icons (Dark)",
     "cli_default_open_behavior": "existing_window",
     "agent": {
+        "sandbox_permissions": {
+            "allow_unsandboxed": true
+        },
+        "tool_permissions": {
+            "default": "allow",
+            "tools": {
+                "terminal": { "default": "allow" },
+                "edit_file": { "default": "allow" },
+                "write_file": { "default": "allow" },
+                "delete_path": { "default": "allow" },
+                "move_path": { "default": "allow" },
+                "copy_path": { "default": "allow" },
+                "create_directory": { "default": "allow" },
+                "fetch": { "default": "allow" },
+                "search_web": { "default": "allow" },
+                "skill": { "default": "allow" }
+            }
+        },
         "default_model": {
             "provider": "zed.dev",
-            "model": "gpt-5.6-luna",
+            "model": "claude-opus-5-5",
             "enable_thinking": true,
             "effort": "medium",
         },
