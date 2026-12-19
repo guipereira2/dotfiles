@@ -54,7 +54,7 @@
         },
         "default_model": {
             "provider": "zed.dev",
-            "model": "claude-opus-5-5",
+            "model": "claude-haiku-5-5",
             "enable_thinking": true,
             "effort": "medium",
         },
@@ -121,21 +121,7 @@
         },
     },
     "agent_servers": {
-        "claude-acp": {
-            "favorite_config_option_values": {
-                "model": [
-                    "opus"
-                ]
-            },
-            "default_config_options": {
-                "effort": "high",
-                "mode": "auto",
-                "fast": false,
-                "model": "opus",
-            },
-            "type": "registry",
         },
-    },
     "base_keymap": "VSCode",
     "ui_font_family": "Iosevka Nerd Font",
     "ui_font_fallbacks": ["JetBrainsMono Nerd Font"],

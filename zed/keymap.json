@@ -270,8 +270,6 @@
         "context": "AcpThread",
         "bindings": {
             "ctrl-c": "editor::Cancel",
-            "shift-tab": null,
-            "ctrl-tab": "agent::CycleModeSelector",
             "ctrl-a =": "agent::OpenAgentDiff",
             "ctrl-a shift-y": "agent::AllowOnce",
             "ctrl-a shift-q": "agent::AllowAlways",
@@ -282,8 +280,6 @@
         "context": "AcpThread > Editor",
         "bindings": {
             "ctrl-c": "editor::Cancel",
-            "shift-tab": null,
-            "ctrl-tab": "agent::CycleModeSelector",
             "ctrl-a =": "agent::OpenAgentDiff",
             "ctrl-a enter": "agent::KeepAll",
             "ctrl-a backspace": "agent::RejectAll",
