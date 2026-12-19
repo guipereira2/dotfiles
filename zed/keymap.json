@@ -112,7 +112,15 @@
         "context": "GitPanel",
         "bindings": {
             "ctrl-a shift-a": "git::StageAll",
+            "ctrl-a shift-u": "git::UnstageAll",
             "ctrl-a shift-p": "git::Push",
+        },
+    },
+    {
+        "context": "GitPanel && ChangesList && !GitBranchSelector && !GitRepositorySelector",
+        "bindings": {
+            "s": "git::StageFile",
+            "u": "git::UnstageFile",
         },
     },
     {
