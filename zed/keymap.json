@@ -269,6 +269,7 @@
     {
         "context": "ThreadsSidebar",
         "bindings": {
+            "ctrl-a h": "agents_sidebar::ToggleThreadHistory",
             "ctrl-a ,": "agent::RenameSelectedThread",
             "ctrl-a shift-t": "agent::NewTerminalThread",
             "ctrl-a shift-n": ["agent::NewExternalAgentThread", { "agent": "native_agent" }],
