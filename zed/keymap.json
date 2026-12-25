@@ -279,6 +279,8 @@
         "context": "AcpThread",
         "bindings": {
             "ctrl-c": "editor::Cancel",
+            "ctrl-alt-/": null,
+            "ctrl-a m": "agent::ToggleModelSelector",
             "ctrl-a =": "agent::OpenAgentDiff",
             "ctrl-a shift-y": "agent::AllowOnce",
             "ctrl-a shift-q": "agent::AllowAlways",
@@ -289,6 +291,8 @@
         "context": "AcpThread > Editor",
         "bindings": {
             "ctrl-c": "editor::Cancel",
+            "ctrl-alt-/": null,
+            "ctrl-a m": "agent::ToggleModelSelector",
             "ctrl-a =": "agent::OpenAgentDiff",
             "ctrl-a enter": "agent::KeepAll",
             "ctrl-a backspace": "agent::RejectAll",
