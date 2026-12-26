@@ -261,6 +261,8 @@
     {
         "context": "AgentPanel > Terminal",
         "bindings": {
+            "ctrl-f": null,
+            "ctrl-a f": "agent::ToggleSearch",
             "ctrl-a ,": "agent::RenameSelectedThread",
             "ctrl-a shift-t": "agent::NewTerminalThread",
             "ctrl-a shift-n": ["agent::NewExternalAgentThread", { "agent": "native_agent" }],
@@ -279,8 +281,11 @@
         "context": "AcpThread",
         "bindings": {
             "ctrl-c": "editor::Cancel",
+            "ctrl-a e": "agent::ScrollOutputToBottom",
             "ctrl-alt-/": null,
             "ctrl-a m": "agent::ToggleModelSelector",
+            "ctrl-f": null,
+            "ctrl-a f": "agent::ToggleSearch",
             "ctrl-a =": "agent::OpenAgentDiff",
             "ctrl-a shift-y": "agent::AllowOnce",
             "ctrl-a shift-q": "agent::AllowAlways",
@@ -288,11 +293,21 @@
         },
     },
     {
+        "context": "AcpThreadSearchBar",
+        "bindings": {
+            "ctrl-f": null,
+            "ctrl-a f": "search::FocusSearch",
+        },
+    },
+    {
         "context": "AcpThread > Editor",
         "bindings": {
             "ctrl-c": "editor::Cancel",
+            "ctrl-a e": "agent::ScrollOutputToBottom",
             "ctrl-alt-/": null,
             "ctrl-a m": "agent::ToggleModelSelector",
+            "ctrl-f": null,
+            "ctrl-a f": "agent::ToggleSearch",
             "ctrl-a =": "agent::OpenAgentDiff",
             "ctrl-a enter": "agent::KeepAll",
             "ctrl-a backspace": "agent::RejectAll",
