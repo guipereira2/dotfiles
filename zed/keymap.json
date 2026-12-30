@@ -297,6 +297,15 @@
         "bindings": {
             "ctrl-f": null,
             "ctrl-a f": "search::FocusSearch",
+            "ctrl-n": "agent::SelectNextThreadMatch",
+            "ctrl-p": "agent::SelectPreviousThreadMatch",
+        },
+    },
+    {
+        "context": "AcpThreadSearchBar > Editor",
+        "bindings": {
+            "ctrl-n": "agent::SelectNextThreadMatch",
+            "ctrl-p": "agent::SelectPreviousThreadMatch",
         },
     },
     {
